@@ -1,7 +1,7 @@
 <!-- Professional profile README | bilayet5821 -->
 <div align="center">
 
-<img src="./assets/banner(2).svg" width="100%" alt="Md. Bilayet Hossain — AI Researcher and Developer; AI Engineering, Software Development, Data Science" />
+<img src="https://raw.githubusercontent.com/bilayet5821/bilayet5821/main/assets/banner.svg?v=3" width="100%" alt="Md. Bilayet Hossain — AI Researcher &amp; Software Developer" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=githubpages&logoColor=white)](https://bilayet5821.github.io/bilayet-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-bilayet-hossain/)
