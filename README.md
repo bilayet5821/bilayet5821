@@ -1,9 +1,11 @@
 <!-- Professional profile README | bilayet5821 -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D2038,100:2563EB&height=200&section=header&text=Md.%20Bilayet%20Hossain&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%26%20Developer&descSize=20&descAlignY=62" alt="Md. Bilayet Hossain — AI Researcher & Developer" />
+<img src="./profile.jpg" width="145" alt="Portrait of Md. Bilayet Hossain" />
 
-# AI Researcher & Developer
+# Md. Bilayet Hossain
+
+### AI Researcher & Developer
 
 **AI Engineering · Software Development · Data Science**
 
@@ -19,39 +21,60 @@
 
 ## About Me
 
-I am an AI researcher and developer with a background in Computer Science and Engineering. My work focuses on developing machine learning models, building intelligent applications, analyzing data, and creating full-stack software solutions.
+I build machine learning models, AI-powered applications and full-stack software, with a focus on turning data and research into practical solutions. I am a Research Assistant at HIRL, Daffodil International University, with international research experience at UEC, Tokyo, Japan.
 
-I am currently a Research Assistant at the Health Informatics Research Lab (HIRL), Daffodil International University. My research and development experience spans computer vision, generative AI, explainable AI, multimodal systems, and web development. I enjoy translating research ideas into practical, efficient, and reliable systems.
+**Open to:** AI/ML Engineering, Data Science, Software Development and Research Engineering opportunities.
 
 ## Featured Projects
 
 ### AI & Machine Learning Engineering
 
-| Project | Overview | Technology |
-| :--- | :--- | :--- |
-| [SupplierGuard-AI](https://github.com/bilayet5821/SupplierGuard-AI) | Explainable supplier document compliance with evidence-backed decisions, PDF audit reports, and human review. | Python, LangGraph |
-| [ModalX-AI](https://github.com/bilayet5821/modalx-ai) | Offline video-based sentiment and presentation assessment with local processing. | Python, Computer Vision, Multimodal AI |
-| Difficulty-Aware VLM Routing | Cost-constrained model selection for efficient visual question answering; accepted at ICCIT 2026. | Machine Learning, VLMs, Model Evaluation |
+**[SupplierGuard-AI](https://github.com/bilayet5821/SupplierGuard-AI)** — Intelligent document compliance
+
+- Evidence-backed compliance decisions, PDF audit reports and human-in-the-loop review.
+- **Stack:** Python, LangGraph
+
+**[ModalX-AI](https://github.com/bilayet5821/modalx-ai)** — Offline multimodal video analysis
+
+- Local video processing for sentiment and presentation assessment; 1st Runner-Up, ModalX-AI Challenge.
+- **Stack:** Python, Computer Vision, Multimodal AI
+
+**Difficulty-Aware VLM Routing** — Efficient visual question answering
+
+- Cost-constrained model selection balancing answer quality and computational cost; accepted at ICCIT 2026.
+- **Stack:** Machine Learning, Vision-Language Models, Model Evaluation
 
 ### Software Development & Engineering
 
-| Project | Overview | Technology |
-| :--- | :--- | :--- |
-| [Dhaka Tesla Pool](https://github.com/bilayet5821/dhaka-tesla-pool) | Dockerized ride-sharing platform with session-based authentication and role-based access control. | React, TypeScript, Node.js, Express, PostgreSQL, Docker |
-| [CampusFix](https://github.com/bilayet5821/campusfix-web) | Smart campus issue reporting and resolution management system. | Laravel, PHP, Web Development |
+**[Dhaka Tesla Pool](https://github.com/bilayet5821/dhaka-tesla-pool)** — Full-stack ride-sharing platform
+
+- Session-based authentication, role-based access control and containerized development.
+- **Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Docker, Vitest
+
+**[CampusFix](https://github.com/bilayet5821/campusfix-web)** — Campus issue management
+
+- Issue reporting and resolution workflows, role-based access and collaborative development using GitHub pull requests.
+- **Stack:** Laravel, PHP, Web Development
 
 ### Data Science & Analytics
 
-| Project | Overview | Technology |
-| :--- | :--- | :--- |
-| [XAI-Driven Anemia Classification](https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System) | Interpretable clinical decision support using hematological parameters; achieved 98.98% accuracy in the reported Random Forest experiment. | Random Forest, SHAP, React, TypeScript |
+**[XAI-Driven Anemia Classification](https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System)** — Interpretable predictive modeling
+
+- Hematological data analysis, Random Forest classification and SHAP explanations; 98.98% accuracy in the reported experiment (not clinical validation).
+- 1st Runner-Up, National Data Science Summit 2026 research poster presentation.
+- **Stack:** Random Forest, SHAP, React, TypeScript
 
 ### Research & Advanced AI
 
-| Project | Overview | Technology |
-| :--- | :--- | :--- |
-| SpectraMoE-MambaNet | Lightweight spectral-spatial medical image segmentation with adaptive expert routing. Undergraduate thesis. | PyTorch, Vision Mamba, Deep Learning |
-| [BengaliDiff](https://github.com/bilayet5821/BengaliDiff-Diffusion-Model-Few-Shot-Bengali-Font-Generation) | Diffusion-based few-shot Bengali font generation with content-style representation learning. [Published paper](https://doi.org/10.1007/978-3-032-09371-4_7). | Python, PyTorch, Diffusion Models |
+**SpectraMoE-MambaNet** — Efficient medical image segmentation
+
+- Undergraduate thesis integrating spectral-spatial learning and adaptive expert routing in a lightweight Vision Mamba framework.
+- **Stack:** PyTorch, Vision Mamba, Deep Learning
+
+**[BengaliDiff](https://github.com/bilayet5821/BengaliDiff-Diffusion-Model-Few-Shot-Bengali-Font-Generation)** — Few-shot font generation
+
+- Diffusion-based generation with content-style representation learning; first-author peer-reviewed publication.
+- **Stack:** Python, PyTorch, Diffusion Models · [Paper](https://doi.org/10.1007/978-3-032-09371-4_7)
 
 [Explore all repositories](https://github.com/bilayet5821?tab=repositories)
 
@@ -59,31 +82,31 @@ I am currently a Research Assistant at the Health Informatics Research Lab (HIRL
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-334155?style=flat-square) ![C](https://img.shields.io/badge/C-334155?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square) ![Dart](https://img.shields.io/badge/Dart-334155?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-334155?style=flat-square)
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-334155?style=flat-square&logo=php&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-334155?style=flat-square&logo=dart&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-334155?style=flat-square&logo=gnubash&logoColor=white)
 
 ### AI & Machine Learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-334155?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-334155?style=flat-square) ![Keras](https://img.shields.io/badge/Keras-334155?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-334155?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-334155?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-334155?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-334155?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-334155?style=flat-square&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-334155?style=flat-square&logo=langchain&logoColor=white)
 
 ### Data Science & Analytics
 
-![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-334155?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-334155?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-334155?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-334155?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-334155?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-334155?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-334155?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-334155?style=flat-square)
 
 ### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-334155?style=flat-square) ![React](https://img.shields.io/badge/React-334155?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-334155?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-334155?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-334155?style=flat-square&logo=vite&logoColor=white)
 
 ### Backend & Database
 
-![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square) ![Express.js](https://img.shields.io/badge/Express.js-334155?style=flat-square) ![Laravel](https://img.shields.io/badge/Laravel-334155?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-334155?style=flat-square&logo=express&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-334155?style=flat-square&logo=laravel&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Development Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-334155?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square) ![VS Code](https://img.shields.io/badge/VS%20Code-334155?style=flat-square) ![Kaggle](https://img.shields.io/badge/Kaggle-334155?style=flat-square) ![Google Colab](https://img.shields.io/badge/Google%20Colab-334155?style=flat-square)
+![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-334155?style=flat-square) ![Kaggle](https://img.shields.io/badge/Kaggle-334155?style=flat-square&logo=kaggle&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-334155?style=flat-square&logo=googlecolab&logoColor=white)
 
 ### Research & Writing
 
-![LaTeX](https://img.shields.io/badge/LaTeX-334155?style=flat-square) ![Zotero](https://img.shields.io/badge/Zotero-334155?style=flat-square) ![Mendeley](https://img.shields.io/badge/Mendeley-334155?style=flat-square)
+![LaTeX](https://img.shields.io/badge/LaTeX-334155?style=flat-square&logo=latex&logoColor=white) ![Zotero](https://img.shields.io/badge/Zotero-334155?style=flat-square&logo=zotero&logoColor=white) ![Mendeley](https://img.shields.io/badge/Mendeley-334155?style=flat-square&logo=mendeley&logoColor=white)
 
 ## Technical Focus Areas
 
@@ -138,8 +161,8 @@ I am currently a Research Assistant at the Health Informatics Research Lab (HIRL
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=bilayet5821&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilayet5821&layout=compact&hide_border=true&theme=transparent" alt="Repository language distribution" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=bilayet5821&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" alt="GitHub statistics" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilayet5821&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Repository language distribution" />
 
 [View contribution activity](https://github.com/bilayet5821#contribution-activity) · [Browse repositories](https://github.com/bilayet5821?tab=repositories)
 
@@ -153,6 +176,5 @@ I welcome opportunities in AI engineering, software development, data science, a
 
 [Portfolio](https://bilayet5821.github.io/bilayet-portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-bilayet-hossain/) · [Google Scholar](https://scholar.google.com/citations?user=t5B0ui0AAAAJ) · [ORCID](https://orcid.org/0009-0004-7623-9373) · [ResearchGate](https://www.researchgate.net/profile/Md-Bilayet-Hossain-2)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D2038,100:2563EB&height=90&section=footer" alt="" />
 
 </div>
