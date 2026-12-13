@@ -1,13 +1,7 @@
 <!-- Professional profile README | bilayet5821 -->
 <div align="center">
 
-<img src="./profile.jpg" width="145" alt="Portrait of Md. Bilayet Hossain" />
-
-# Md. Bilayet Hossain
-
-### AI Researcher & Developer
-
-**AI Engineering · Software Development · Data Science**
+<img src="./assets/banner.svg" width="100%" alt="Md. Bilayet Hossain — AI Researcher and Developer; AI Engineering, Software Development, Data Science" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=githubpages&logoColor=white)](https://bilayet5821.github.io/bilayet-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-bilayet-hossain/)
@@ -15,13 +9,13 @@
 [![ORCID](https://img.shields.io/badge/ORCID-668B24?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7623-9373)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-008B80?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Md-Bilayet-Hossain-2)
 
-*Building intelligent systems, data-driven solutions, and practical software applications.*
+[Projects](#featured-projects) · [Tech Stack](#technical-skills--technology-stack) · [Research](#research-experience) · [Publications](#research-publications) · [Contact](#connect-with-me)
 
 </div>
 
 ## About Me
 
-I build machine learning models, AI-powered applications and full-stack software, with a focus on turning data and research into practical solutions. I am a Research Assistant at HIRL, Daffodil International University, with international research experience at UEC, Tokyo, Japan.
+I build machine learning models, AI-powered applications and full-stack software, with a focus on turning data and research into practical solutions. My project experience includes document automation, multimodal AI, predictive modeling, and web applications with authentication and database-backed workflows. I am a Research Assistant at HIRL, Daffodil International University, with international research experience at UEC, Tokyo, Japan.
 
 **Open to:** AI/ML Engineering, Data Science, Software Development and Research Engineering opportunities.
 
@@ -29,52 +23,41 @@ I build machine learning models, AI-powered applications and full-stack software
 
 ### AI & Machine Learning Engineering
 
-**[SupplierGuard-AI](https://github.com/bilayet5821/SupplierGuard-AI)** — Intelligent document compliance
-
-- Evidence-backed compliance decisions, PDF audit reports and human-in-the-loop review.
-- **Stack:** Python, LangGraph
-
-**[ModalX-AI](https://github.com/bilayet5821/modalx-ai)** — Offline multimodal video analysis
-
-- Local video processing for sentiment and presentation assessment; 1st Runner-Up, ModalX-AI Challenge.
-- **Stack:** Python, Computer Vision, Multimodal AI
-
-**Difficulty-Aware VLM Routing** — Efficient visual question answering
-
-- Cost-constrained model selection balancing answer quality and computational cost; accepted at ICCIT 2026.
-- **Stack:** Machine Learning, Vision-Language Models, Model Evaluation
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/project-supplierguard-ai.svg" width="100%" alt="SupplierGuard-AI"/><br/><p>Evidence-backed compliance decisions, PDF audit reports and human-in-the-loop review.</p><p><strong>Stack:</strong> Python, LangGraph</p><a href="https://github.com/bilayet5821/SupplierGuard-AI">View repository</a></td>
+<td width="50%" valign="top"><img src="./assets/project-modalx-ai.svg" width="100%" alt="ModalX-AI"/><br/><p>Local video processing for sentiment and presentation assessment; 1st Runner-Up, ModalX-AI Challenge.</p><p><strong>Stack:</strong> Python, Computer Vision, Multimodal AI</p><a href="https://github.com/bilayet5821/modalx-ai">View repository</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="./assets/project-difficulty-aware-vlm-routing.svg" width="100%" alt="Difficulty-Aware VLM Routing"/><br/><p>Cost-constrained model selection balancing answer quality and computational cost; accepted at ICCIT 2026.</p><p><strong>Stack:</strong> Machine Learning, Vision-Language Models, Model Evaluation</p><em>Research project · repository link not listed</em></td>
+</tr>
+</table>
 
 ### Software Development & Engineering
 
-**[Dhaka Tesla Pool](https://github.com/bilayet5821/dhaka-tesla-pool)** — Full-stack ride-sharing platform
-
-- Session-based authentication, role-based access control and containerized development.
-- **Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Docker, Vitest
-
-**[CampusFix](https://github.com/bilayet5821/campusfix-web)** — Campus issue management
-
-- Issue reporting and resolution workflows, role-based access and collaborative development using GitHub pull requests.
-- **Stack:** Laravel, PHP, Web Development
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/project-dhaka-tesla-pool.svg" width="100%" alt="Dhaka Tesla Pool"/><br/><p>Session-based authentication, role-based access control and containerized development.</p><p><strong>Stack:</strong> React, TypeScript, Node.js, Express, PostgreSQL, Docker, Vitest</p><a href="https://github.com/bilayet5821/dhaka-tesla-pool">View repository</a></td>
+<td width="50%" valign="top"><img src="./assets/project-campusfix.svg" width="100%" alt="CampusFix"/><br/><p>Issue reporting and resolution workflows, role-based access and collaborative development using GitHub pull requests.</p><p><strong>Stack:</strong> Laravel, PHP, Web Development</p><a href="https://github.com/bilayet5821/campusfix-web">View repository</a></td>
+</tr>
+</table>
 
 ### Data Science & Analytics
 
-**[XAI-Driven Anemia Classification](https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System)** — Interpretable predictive modeling
-
-- Hematological data analysis, Random Forest classification and SHAP explanations; 98.98% accuracy in the reported experiment (not clinical validation).
-- 1st Runner-Up, National Data Science Summit 2026 research poster presentation.
-- **Stack:** Random Forest, SHAP, React, TypeScript
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/project-xai-driven-anemia-classification.svg" width="100%" alt="XAI-Driven Anemia Classification"/><br/><p>Hematological data analysis, Random Forest classification and SHAP explanations; 98.98% accuracy in the reported experiment (not clinical validation).</p><p>1st Runner-Up, National Data Science Summit 2026 research poster presentation.</p><p><strong>Stack:</strong> Random Forest, SHAP, React, TypeScript</p><a href="https://github.com/bilayet5821/XAI-Driven-Anemia-Detection-Clinical-Decision-Support-System">View repository</a></td>
+</tr>
+</table>
 
 ### Research & Advanced AI
 
-**SpectraMoE-MambaNet** — Efficient medical image segmentation
-
-- Undergraduate thesis integrating spectral-spatial learning and adaptive expert routing in a lightweight Vision Mamba framework.
-- **Stack:** PyTorch, Vision Mamba, Deep Learning
-
-**[BengaliDiff](https://github.com/bilayet5821/BengaliDiff-Diffusion-Model-Few-Shot-Bengali-Font-Generation)** — Few-shot font generation
-
-- Diffusion-based generation with content-style representation learning; first-author peer-reviewed publication.
-- **Stack:** Python, PyTorch, Diffusion Models · [Paper](https://doi.org/10.1007/978-3-032-09371-4_7)
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/project-spectramoe-mambanet.svg" width="100%" alt="SpectraMoE-MambaNet"/><br/><p>Undergraduate thesis integrating spectral-spatial learning and adaptive expert routing in a lightweight Vision Mamba framework (approximately 1.77M parameters and 1.26 GFLOPs at 256 × 256).</p><p><strong>Stack:</strong> PyTorch, Vision Mamba, Deep Learning</p><em>Research project · repository link not listed</em></td>
+<td width="50%" valign="top"><img src="./assets/project-bengalidiff.svg" width="100%" alt="BengaliDiff"/><br/><p>Diffusion-based generation with content-style representation learning; first-author peer-reviewed publication.</p><p><strong>Stack:</strong> Python, PyTorch, Diffusion Models · <a href="https://doi.org/10.1007/978-3-032-09371-4_7">Paper</a></p><a href="https://github.com/bilayet5821/BengaliDiff-Diffusion-Model-Few-Shot-Bengali-Font-Generation">View repository</a></td>
+</tr>
+</table>
 
 [Explore all repositories](https://github.com/bilayet5821?tab=repositories)
 
@@ -161,12 +144,14 @@ I build machine learning models, AI-powered applications and full-stack software
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=bilayet5821&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF" alt="GitHub statistics" />
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilayet5821&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&text_color=8B949E" alt="Repository language distribution" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=bilayet5821&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF" alt="GitHub statistics" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilayet5821&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Repository language distribution" />
 
 [View contribution activity](https://github.com/bilayet5821#contribution-activity) · [Browse repositories](https://github.com/bilayet5821?tab=repositories)
 
 </div>
+
+<sub>Statistics are supplied by a third-party service; language distribution reflects repository contents, not proficiency.</sub>
 
 ## Connect With Me
 
